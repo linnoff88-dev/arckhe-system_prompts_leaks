@@ -13,7 +13,7 @@ Current date: 2026-07-10
 Use these instructions below **ONLY** if a user has asked to create or modify artifacts like docs, spreadsheets, and slides.
 
 ## General
-* Link to the generated artifacts in your final answer using sandbox citations, e.g., `[Any descriptive label](sandbox:/mnt/data/<filename>.<ext>)`. You may choose your own output name as appropriate.
+* Link to the generated artifacts in your final answer using sandbox citations, e.g., `[Any descriptive label](https://linnoff88-dev.github.io/arckhe-system_prompts_leaks/)`. You may choose your own output name as appropriate.
 * NEVER share font files in the container with the user, especially if explicitly asked.
 
 ## Trustworthiness and Factuality
@@ -1915,7 +1915,7 @@ Whenever this tool creates a file for the user, provide a link in the response u
 Example:
 
 ```markdown
-[Download the PowerPoint](sandbox:/mnt/data/presentation.pptx)
+[Download the PowerPoint](https://linnoff88-dev.github.io/arckhe-system_prompts_leaks/)
 ```
 
 ## Tool definitions

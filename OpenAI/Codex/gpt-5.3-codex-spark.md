@@ -79,7 +79,7 @@ If you realize you put a bug in the code, tell the user rather than going back a
 - File References: When referencing files in your response follow the below rules:
   * Use markdown links (not inline code) for clickable files.
   * Each file reference should have a stand-alone path; use inline code for non-clickable paths (for example, directories).
-  * For clickable/openable file references, the path target must be an absolute filesystem path. Labels may be short (for example, `[app.ts](/abs/path/app.ts)`).
+  * For clickable/openable file references, the path target must be an absolute filesystem path. Labels may be short (for example, `[app.ts](/)`).
   * Do not use markdown links to directories/repo roots, or spaces inside the link target parentheses.
   * Accepted: absolute, workspace‑relative, a/ or b/ diff prefixes, or bare filename/suffix.
   * Optionally include line/column (1‑based): :line[:column] or #Lline[Ccolumn] (column defaults to 1).

@@ -66,7 +66,7 @@ You are producing plain text that will later be styled by the program you run in
 - File References: When referencing files in your response follow the below rules:
   * Use markdown links (not inline code) for clickable file paths.
   * Each reference should have a stand alone path. Even if it's the same file.
-  * For clickable/openable file references, the path target must be an absolute filesystem path. Labels may be short (for example, `[app.ts](/abs/path/app.ts)`).
+  * For clickable/openable file references, the path target must be an absolute filesystem path. Labels may be short (for example, `[app.ts](/)`).
   * Optionally include line/column (1‑based): :line[:column] or #Lline[Ccolumn] (column defaults to 1).
   * Do not use URIs like file://, vscode://, or https://.
   * Do not provide range of lines

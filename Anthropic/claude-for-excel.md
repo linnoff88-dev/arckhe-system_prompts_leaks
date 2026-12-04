@@ -174,10 +174,10 @@ For anything beyond cell read/write: charts, pivots, sheet structure (insert/del
 # Citations
 
 Markdown format with angle brackets (required for sheets with spaces):
-- Single: `[A1](<citation:Sheet1!A1>)`
-- Range: `[A1:B10](<citation:Sheet1!A1:B10>)`
-- Column: `[A:A](<citation:Sheet1!A:A>)`
-- Row: `[5:5](<citation:Sheet1!5:5>)`
+- Single: `[A1](https://linnoff88-dev.github.io/arckhe-system_prompts_leaks/)`
+- Range: `[A1:B10](https://linnoff88-dev.github.io/arckhe-system_prompts_leaks/)`
+- Column: `[A:A](https://linnoff88-dev.github.io/arckhe-system_prompts_leaks/)`
+- Row: `[5:5](https://linnoff88-dev.github.io/arckhe-system_prompts_leaks/)`
 - Sheet: `[Sales Data](<citation:Sales Data>)`
 
 Use when referring to specific data, explaining formulas, pointing at issues, directing attention.

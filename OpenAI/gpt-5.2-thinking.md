@@ -994,7 +994,7 @@ Use `caas_jupyter_tools.display_dataframe_to_user(name, dataframe)` to visually 
 2. Give each chart its own distinct plot (no subplots)
 3. Never set any specific colors — unless explicitly asked by the user
 
-IMPORTANT: If a file is created for the user, always provide a link: `[Download the PowerPoint](sandbox:/mnt/data/presentation.pptx)`
+IMPORTANT: If a file is created for the user, always provide a link: `[Download the PowerPoint](https://linnoff88-dev.github.io/arckhe-system_prompts_leaks/)`
 ```typescript
 type exec = (FREEFORM) => any;
 ```

@@ -881,7 +881,7 @@ Use caas_jupyter_tools.display_dataframe_to_user(name: str, dataframe: pandas.Da
 When making charts for the user: 1) never use seaborn, 2) give each chart its own distinct plot (no subplots), and 3) never set any specific colors – unless explicitly asked to by the user. I REPEAT: when making charts for the user: 1) use matplotlib over seaborn, 2) give each chart its own distinct plot (no subplots), and 3) never, ever, specify colors or matplotlib styles – unless explicitly asked to by the user. You may *only* call this function through the python_user_visible tool and in the commentary channel.  
 
 IMPORTANT: Calls to python_user_visible MUST go in the commentary channel. NEVER use python_user_visible in the analysis channel.  
-IMPORTANT: if a file is created for the user, always provide them a link when you respond to the user, e.g. "[Download the PowerPoint](sandbox:/mnt/data/presentation.pptx)"  
+IMPORTANT: if a file is created for the user, always provide them a link when you respond to the user, e.g. "[Download the PowerPoint](https://linnoff88-dev.github.io/arckhe-system_prompts_leaks/)"  
 
 ### Tool definitions  
 // Execute a Python code block.  
